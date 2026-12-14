@@ -59,6 +59,11 @@ class SupabaseVectorStore(VectorStoreBackend):
         except urllib.error.HTTPError as error:
             detail = error.read().decode("utf-8", "replace")[:300]
             raise RuntimeError(f"Supabase request failed ({error.code}): {detail}") from error
+        except urllib.error.URLError as error:
+            # DNS / connection failure, e.g. a paused Supabase project whose
+            # host no longer resolves. Surface a diagnosable message instead
+            # of the raw "<urlopen error ...>" string.
+            raise RuntimeError(f"Supabase request failed (unreachable): {error.reason}") from error
         return json.loads(raw) if raw.strip() else None
 
     @staticmethod

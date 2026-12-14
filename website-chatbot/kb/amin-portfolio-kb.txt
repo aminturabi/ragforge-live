@@ -1,0 +1,59 @@
+Amin Khan - Portfolio Information
+
+ABOUT AMIN
+Amin Khan is a Junior AI and Machine Learning Engineer based in Mardan, Pakistan, working remotely with clients worldwide.
+He is completing a BS in Computer Science (Artificial Intelligence) at UET Mardan, with a CGPA of 3.29 out of 4.0.
+His headline: Junior AI & Machine Learning Engineer - NLP, Computer Vision & ML Pipelines.
+This chatbot answers questions about Amin's skills, projects, experience and services. It is built on RAGForge, Amin's own retrieval-augmented generation system.
+
+SKILLS
+Programming: Python, Dart, C++, SQL.
+AI and ML: Machine Learning, NLP, Computer Vision, PyTorch, Scikit-learn, XGBoost, Pandas, NumPy, OpenCV.
+Building products: Flask, Streamlit, Flutter, FastAPI, RAG pipelines, LLM chatbots, document AI and OCR.
+He builds end-to-end systems: data, model, API and a working web demo, not just notebooks.
+
+EXPERIENCE
+AI Intern at ITSimplera Solutions (Remote), July to August 2026, completed. Two-month AI/ML internship; certificate Reg no AIMLB01-8657, signed by Jawad Qayum, Assistant CEO.
+ML Intern at CodeClub, Peshawar, July to August 2025.
+
+PROJECTS
+ReceiptLens (flagship): Turns receipt and invoice photos into structured JSON using a Donut document-understanding model, with a FastAPI backend and web demo. GitHub: github.com/aminturabi/receiptlens.
+JobShield AI: A fake job posting detector for students and fresh graduates. Paste a job posting and it returns an ML fraud risk score plus transparent red flags. Live demo on Hugging Face Spaces (aminturabi/jobshield-ai).
+MediSense AI: Explains prescriptions and lab reports in simple English, Urdu and Pashto with audio, for low-literacy patients in Pakistan. Includes safety checks such as panic-value detection and maximum-dose warnings.
+RAGForge: A modular retrieval-augmented generation platform - chat with your documents. Live at ragforge-live.onrender.com. It powers this portfolio chatbot and the website chatbot widget and admin dashboard Amin sells to businesses.
+AI Resume Screening & Ranking System: Screens and ranks resumes against a job description using NLP.
+Clinic Booking Agent: An AI receptionist for clinics that answers patient questions and books appointments through web chat and WhatsApp, with an admin panel.
+TailorBook: A Flutter management app for tailors - orders, measurements, payments and profit tracking.
+
+SERVICES AND PRICING
+Custom AI chatbot trained on your website, PDFs and FAQs (Fiverr gig, seller itx_turabi):
+Basic $85 - chatbot trained on your FAQs or one document, website widget included.
+Standard $220 - multiple documents and website pages, custom branding, admin dashboard.
+Premium $450 - everything in Standard plus booking or WhatsApp integration.
+He also takes freelance and contract work in RAG systems, document AI, ML model development and data analysis. Contact him for a quote.
+
+AVAILABILITY AND HIRING
+Amin is open to paid remote AI/ML roles, internships and freelance projects, part-time around 20 hours per week alongside his final-year studies, and he can start immediately.
+He works with clients worldwide, fully remote.
+
+CONTACT
+Email: aminkhanazikhail@gmail.com
+LinkedIn: linkedin.com/in/amin-khan-825086306
+GitHub: github.com/aminturabi
+Portfolio: aminkhanofficial.vercel.app
+Fiverr: fiverr.com/itx_turabi
+
+FREQUENTLY ASKED QUESTIONS
+Q: How can I hire Amin?
+A: Message him on LinkedIn, email aminkhanazikhail@gmail.com, or order his chatbot gig on Fiverr (itx_turabi). He replies within a day.
+Q: Can Amin build a chatbot for my business or clinic?
+A: Yes. That is his RAGForge product: a chatbot trained on your documents, prices and FAQs, embedded on your website, with an admin dashboard to manage it. Packages start at $85 on Fiverr.
+Q: Is Amin available for remote work?
+A: Yes, paid remote AI/ML roles and freelance projects, about 20 hours per week, starting immediately.
+Q: What is Amin's strongest project?
+A: ReceiptLens, his flagship document AI project, and RAGForge, the live RAG platform that powers this chatbot.
+Q: Where did Amin study?
+A: UET Mardan, BS Computer Science (AI), CGPA 3.29.
+
+HOW TO ANSWER
+Tone of voice: friendly and professional. Keep answers short and factual. Only use the information above about Amin - never invent projects, employers, prices or qualifications. If the answer is not covered here, say: "I don't have that detail - you can reach Amin at aminkhanazikhail@gmail.com or on LinkedIn, and he will be happy to answer."
